@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vexor AI — Autonomous Cybersecurity Copilot</title>
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -21,6 +22,7 @@
             }
         }
     </script>
+    <!-- Google Fonts: JetBrains Mono & Orbitron -->
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
     
     <style>
@@ -95,11 +97,13 @@
 </head>
 <body class="text-gray-400 selection:bg-white selection:text-black min-h-screen">
 
+    <!-- ЖИДКИЙ ЗАДНИЙ ПЛАН -->
     <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
         <div class="absolute top-[15%] left-[20%] w-[35vw] h-[35vw] bg-white/[0.03] rounded-full filter blur-[100px] animate-blob-1"></div>
         <div class="absolute bottom-[25%] right-[15%] w-[40vw] h-[40vw] bg-cyberCyan/[0.03] rounded-full filter blur-[130px] animate-blob-2"></div>
     </div>
 
+    <!-- НАВИГАЦИЯ -->
     <header class="sticky top-0 z-50 border-b border-white/5 bg-cyberBlack/60 backdrop-blur-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <div class="flex items-center space-x-3 group cursor-pointer">
@@ -116,6 +120,7 @@
 
     <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         
+        <!-- ГЛАВНЫЙ ЭКРАН -->
         <section class="text-center my-20 md:my-36">
             <div class="inline-flex items-center space-x-2 bg-white/5 border border-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[11px] tracking-widest text-white uppercase mb-8">
                 <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
@@ -143,6 +148,7 @@
             </div>
         </section>
 
+        <!-- БЕНТО-ГРИД БЛОК С ВОЗМОЖНОСТЯМИ -->
         <section id="features" class="my-32">
             <div class="mb-16 text-center max-w-2xl mx-auto">
                 <div class="text-white text-xs tracking-widest uppercase font-bold mb-2">// 01 . ФУНКЦИОНАЛ СИСТЕМЫ</div>
@@ -202,6 +208,7 @@
             </div>
         </section>
 
+        <!-- РАЗДЕЛ: КОМАНДА РАЗРАБОТЧИКОВ -->
         <section id="architect" class="my-32">
             <div class="mb-16 text-center max-w-2xl mx-auto">
                 <div class="text-white text-xs tracking-widest uppercase font-bold mb-2">// 02 . CORE ARCHITECTS</div>
@@ -210,6 +217,7 @@
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
                 
+                <!-- РАЗРАБОТЧИК 1: ГРИГОРИЙ -->
                 <div class="liquid-glass p-6 md:p-8 grid grid-cols-1 sm:grid-cols-3 gap-6 items-center">
                     <div class="relative rounded-xl overflow-hidden border border-white/10 aspect-[3/4] bg-black group">
                         <img src="image_d48d40.jpg" alt="Vexor AI Founder" class="w-full h-full object-cover brightness-100 group-hover:scale-105 transition-all duration-700 ease-out">
@@ -229,6 +237,7 @@
                     </div>
                 </div>
 
+                <!-- РАЗРАБОТЧИК 2: ИЛЬЯ -->
                 <div class="liquid-glass p-6 md:p-8 grid grid-cols-1 sm:grid-cols-3 gap-6 items-center">
                     <div class="relative rounded-xl overflow-hidden border border-white/10 aspect-[3/4] bg-black group">
                         <img src="5305474901076549491_121.jpg" alt="Vexor AI ML Engineer" class="w-full h-full object-cover brightness-100 group-hover:scale-105 transition-all duration-700 ease-out">
@@ -251,7 +260,8 @@
             </div>
         </section>
 
-        <section class="my-44 flex items-center justify-center min-h-[45vh] select-none overflow-hidden">
+        <!-- МАНФИЕСТ-РАЗДЕЛ: УМНЫЙ ЗАПУСК АНИМАЦИИ ПРИ ПОЯВЛЕНИИ НА ЭКРАНЕ -->
+        <section id="manifesto-section" class="my-44 flex items-center justify-center min-h-[45vh] select-none overflow-hidden">
             <div class="w-full max-w-7xl mx-auto text-center px-4">
                 <div class="font-orbitron font-black text-center text-white tracking-widest leading-[1.4] uppercase space-y-4 text-lg sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl flex flex-col items-center justify-center">
                     <div class="min-h-[1.4em] flex items-center justify-center w-full max-w-full break-words"><span id="quote-text-1"></span></div>
@@ -264,6 +274,7 @@
 
     </main>
 
+    <!-- ПОДВАЛ -->
     <footer class="border-t border-white/5 bg-black/90 relative z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-center text-[11px] text-gray-600 tracking-wider">
             <div class="font-mono text-center">
@@ -272,6 +283,7 @@
         </div>
     </footer>
 
+    <!-- НАДЁЖНЫЙ СКРИПТ С ИСПОЛЬЗОВАНИЕМ INTERSECTION OBSERVER -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const lines = [
@@ -284,7 +296,7 @@
             let lineIdx = 0;
             let charIdx = 0;
             
-            // Создаем стильный кибер-курсор
+            // Создаем кибер-курсор
             const cursor = document.createElement('span');
             cursor.textContent = '▋';
             cursor.className = 'inline-block text-white ml-2 animate-pulse text-[1.1em] leading-none select-none';
@@ -312,7 +324,28 @@
                 }
             }
             
-            setTimeout(typeEffect, 600);
+            // Настройка отслеживания появления секции на экране
+            const observerOptions = {
+                root: null, // следим относительно окна браузера
+                threshold: 0.2 // запускаем, когда 20% блока показались на экране
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Появился в зоне видимости — делаем микропаузу и начинаем печатать
+                        setTimeout(typeEffect, 300);
+                        // Выключаем слежку за этим элементом, чтобы анимация не проигрывалась повторно
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            // Цель для отслеживания
+            const targetSection = document.getElementById('manifesto-section');
+            if (targetSection) {
+                observer.observe(targetSection);
+            }
         });
     </script>
 
